@@ -1,1 +1,1 @@
-Welcome to the spot-sdk wiki!
+This repository contains additional configuration to build mypy type stubs for bosdyn-api protobuf files.
