@@ -1,4 +1,9 @@
 Requirements:
 
 protoc >= 3.19.3
-python3.7
+
+
+In the top-level directory,
+
+python3 tools/wheels.py build bosdyn-api --latest-build-requirements --skip-git-ch
+eck
