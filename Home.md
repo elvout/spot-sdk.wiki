@@ -1,1 +1,1 @@
-This repository contains additional configuration to build mypy type stubs for bosdyn-api protobuf files.
+This fork contains additional configuration to build mypy type stubs for bosdyn-api protobuf files.
