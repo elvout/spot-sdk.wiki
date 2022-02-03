@@ -10,9 +10,9 @@
 ## Prerequisites
 
 - protoc
-  - `brew install protobuf`
+  - e.g. `brew install protobuf`
 - mypy-protobuf
-  - `pip3 install mypy-protobuf`
+  - e.g. `pip3 install mypy-protobuf`
   - Check that the exectuable `protoc-gen-mypy` is accessible through your `$PATH`. If Python was installed with Homebrew, the executable's absolute path should be `$(brew --prefix)/bin/protoc-gen-mypy`
 
 ## Building
